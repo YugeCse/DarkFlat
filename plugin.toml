@@ -1,0 +1,9 @@
+id = "darkflat-openidea"
+name = "DarkFlat for OpenIDEA"
+version = "1.0.7"
+description = "DarkFlat dark UI theme ported for OpenIDEA, with a selected-tab underline indicator."
+authors = ["HWANG <yugecosecant@foxmail.com>"]
+openidea-api = "0.1"
+
+[[contributes.themes]]
+path = "themes/darkflat.theme.json"
